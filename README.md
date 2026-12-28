@@ -41,7 +41,7 @@ A modern, minimalist, fully responsive single-page portfolio website for **Adity
 
 ## 📄 Contact Details
 
-- **Email**: adityajareda4001@gmail.com
+- **Email**: aditya.jareda.ug23@nsut.ac.in
 - **Phone**: +91-8745088048
 - **GitHub**: [https://github.com/Aditya-112](https://github.com/Aditya-112)
 - **LinkedIn**: [https://www.linkedin.com/in/aditya-jareda-064811341/](https://www.linkedin.com/in/aditya-jareda-064811341/)

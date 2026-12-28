@@ -98,7 +98,7 @@ const Hero = ({ onOpenResume }) => {
               </a>
 
               <a
-                href="mailto:adityajareda4001@gmail.com"
+                href="mailto:aditya.jareda.ug23@nsut.ac.in"
                 className="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:text-primary-600 dark:hover:text-primary-400 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-200 shadow-sm hover:scale-105"
                 aria-label="Email Aditya"
               >

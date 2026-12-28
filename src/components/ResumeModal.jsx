@@ -6,14 +6,14 @@ const ResumeModal = ({ isOpen, onClose }) => {
 
   const handleDownload = () => {
     const content = `ADITYA JAREDA
-+91-8745088048 | adityajareda4001@gmail.com | LinkedIn: https://www.linkedin.com/in/aditya-jareda-064811341/ | LeetCode: https://leetcode.com/u/adityajareda4001/ | GitHub: https://github.com/Aditya-112
++91-8745088048 | aditya.jareda.ug23@nsut.ac.in | LinkedIn: https://www.linkedin.com/in/aditya-jareda-064811341/ | LeetCode: https://leetcode.com/u/adityajareda4001/ | GitHub: https://github.com/Aditya-112
 
 ===================================================================
 EDUCATION
 ===================================================================
 Course: B.Tech (Computer Science and Engineering)
 College / University: Netaji Subhas University of Technology
-Year: 2023–2027 | CGPA: 7.60
+Year: 2023–2027 | CGPA: 7.70
 
 Course: Board (Class XII)
 College / University: St. John's Academy
@@ -27,44 +27,47 @@ Year: 2020–2021 | Percentage: 80%
 EXPERIENCE
 ===================================================================
 Software Engineer Intern | LARC AI (June 2025)
-- Built an AI gateway to provide a unified API layer across multiple LLM providers, abstracting provider-specific authentication, request/response formats, and API differences.
-- Designed a Transformer-based Model Router to intelligently select suitable AI models based on request characteristics and model capabilities.
-- Developed reusable frontend components and backend APIs for model management and implemented real-time streaming AI responses.
+- Developed a unified AI gateway integrating multiple LLM providers through a standardized API, abstracting provider-specific authentication, request/response formats, and integration logic.
+- Designed a Transformer-based model router to select suitable LLMs based on request characteristics and model capabilities.
+- Engineered reusable frontend components and backend APIs for model management, enabling real-time AI response streaming and seamless model interactions.
 
 ===================================================================
 PROJECTS
 ===================================================================
-1. Veloura – AI-Powered Digital Wardrobe Platform | GitHub (Jul 2026 – Present)
-   - Developed an AI-powered digital wardrobe platform using React, FastAPI, MongoDB, and Gemini API for intelligent wardrobe organization and outfit management.
-   - Built secure authentication, cloud-based image management, and LLM-powered clothing attribute extraction to automatically classify garments and generate detailed metadata.
-   - Engineered scalable REST APIs supporting wardrobe management, AI-based outfit recommendations, favorites, and personalized search using a modular backend architecture.
+1. Veloura – AI-Powered Digital Wardrobe Platform | GitHub (Sep 2026)
+   - Built a full-stack digital wardrobe platform using React.js, Node.js, Express.js, and MongoDB, leveraging Gemini API for automated clothing analysis and personalized outfit recommendations.
+   - Integrated LLM-powered attribute extraction to automatically identify garment categories, colors, patterns, materials, and other clothing metadata from uploaded images.
+   - Implemented secure authentication using Clerk, cloud-based image storage with Cloudinary, and modular REST APIs for wardrobe management, personalized search, favorites, and outfit recommendations.
 
-2. SecureVANET-AI: AI-Powered Intrusion Detection System for Vehicular Networks | GitHub
-   - Designed and deployed an end-to-end AI-powered Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), engineering a scalable pipeline to process over 1.2 billion CAN bus messages through feature engineering, preprocessing, and sequence generation for multiclass attack detection.
-   - Developed a custom Transformer-BiLSTM-Attention architecture in PyTorch, leveraging cross dataset fine-tuning on multiple public CAN intrusion datasets to achieve up to 98% detection accuracy with improved generalization.
-   - Built a production ready full-stack application using React, FastAPI, and PostgreSQL, featuring live CAN bus monitoring, CSV-based traffic analysis, prediction history, confidence visualization, and an interactive SOC-style dashboard for real-time cybersecurity analytics.
+2. SecureVANET-AI: AI-Powered Intrusion Detection System for Vehicular Networks | GitHub (June 2026)
+   - Engineered an end-to-end Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), developing a pipeline to process 1.2B+ CAN bus messages through feature engineering, preprocessing, and sequence generation for multiclass attack detection.
+   - Developed a custom Transformer-BiLSTM-Attention architecture in PyTorch, leveraging cross-dataset fine-tuning on multiple public CAN intrusion datasets to achieve up to 98% detection accuracy with improved generalization.
+   - Built a production-ready full-stack application using React, FastAPI, and PostgreSQL, featuring live CAN bus monitoring, CSV-based traffic analysis, prediction history, confidence visualization, and an interactive SOC-style dashboard for real-time cybersecurity analytics.
 
 ===================================================================
 TECHNICAL SKILLS
 ===================================================================
 - Programming Languages: C++, Python, JavaScript
-- Web Technologies: HTML, CSS, Node.js, Express.js, REST APIs, Vercel AI SDK
-- Databases: SQL, MongoDB, PostgreSQL
-- AI / ML: ML, Deep Learning, Prompt Engineering, OpenAI API (GenAI)
-- Tools & Platforms: Git, GitHub, Postman, Canva, VS Code
-- Core CS: Data Structures & Algorithms, DBMS, OOP, Operating Systems, Computer Networks
+- Web Technologies: React.js, HTML, CSS, Node.js, Express.js, REST APIs
+- AI & Generative AI: Machine Learning, Deep Learning, LLMs, Prompt Engineering, OpenAI API, Vercel AI SDK
+- Databases: MySQL, MongoDB, PostgreSQL
+- Tools & Platforms: Git, GitHub, Postman, AWS, Vercel
+- Core CS Subjects: DSA, OOPS, DBMS, Operating Systems, Computer Networks
 
 ===================================================================
 ACHIEVEMENTS
 ===================================================================
-- Solved 600+ Data Structures & Algorithms problems across LeetCode and Codeforces, demonstrating strong problem-solving and algorithmic skills.
-- Secured Runner-up position in the NSUT BGMI Tournament sponsored by Monster Energy.
+- Ranked in the Top 1% in Data Analytics with Python.
+- Ranked in the Top 1% in Privacy and Security in Online Social Media.
+- Solved 600+ Data Structures & Algorithms problems across LeetCode and GeeksforGeeks.
 
 ===================================================================
 POSITION OF RESPONSIBILITY
 ===================================================================
-- Class Representative — Netaji Subhas University of Technology
+- Class Representative — NSUT
+  Represented student concerns and coordinated academic communication between students and faculty.
 - Discipline In-Charge — St. John's Academy
+  Maintained discipline and coordinated the smooth execution of school activities.
 `;
 
     const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
@@ -118,8 +121,8 @@ POSITION OF RESPONSIBILITY
               <div className="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300">
                 <span>+91-8745088048</span>
                 <span>•</span>
-                <a href="mailto:adityajareda4001@gmail.com" className="text-primary-600 dark:text-primary-400 hover:underline">
-                  adityajareda4001@gmail.com
+                <a href="mailto:aditya.jareda.ug23@nsut.ac.in" className="text-primary-600 dark:text-primary-400 hover:underline">
+                  aditya.jareda.ug23@nsut.ac.in
                 </a>
                 <span>•</span>
                 <a href="https://www.linkedin.com/in/aditya-jareda-064811341/" target="_blank" rel="noreferrer" className="text-primary-600 dark:text-primary-400 hover:underline">
@@ -157,7 +160,7 @@ POSITION OF RESPONSIBILITY
                       <td className="py-2.5 pr-4 font-semibold text-slate-900 dark:text-white">B.Tech (Computer Science and Engineering)</td>
                       <td className="py-2.5 pr-4">Netaji Subhas University of Technology</td>
                       <td className="py-2.5 pr-4 text-center font-mono">2023–2027</td>
-                      <td className="py-2.5 text-right font-mono font-bold text-primary-600 dark:text-primary-400">7.60</td>
+                      <td className="py-2.5 text-right font-mono font-bold text-primary-600 dark:text-primary-400">7.70</td>
                     </tr>
                     <tr>
                       <td className="py-2.5 pr-4">Board (Class XII)</td>
@@ -194,22 +197,22 @@ POSITION OF RESPONSIBILITY
 
                 <ul className="list-disc list-outside pl-5 space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                   <li>
-                    Built an <strong className="text-slate-900 dark:text-white">AI gateway</strong> to provide a <strong className="text-slate-900 dark:text-white">unified API</strong> layer across multiple LLM providers, abstracting provider-specific authentication, request/response formats, and API differences.
+                    Developed a <strong className="text-slate-900 dark:text-white">unified AI gateway</strong> integrating multiple LLM providers through a standardized API, abstracting provider-specific authentication, request/response formats, and integration logic.
                   </li>
                   <li>
-                    Designed a <strong className="text-slate-900 dark:text-white">Transformer-based Model Router</strong> to intelligently select suitable AI models based on request characteristics and model capabilities.
+                    Designed a <strong className="text-slate-900 dark:text-white">Transformer-based model router</strong> to select suitable LLMs based on request characteristics and model capabilities.
                   </li>
                   <li>
-                    Developed reusable frontend components and backend APIs for model management and implemented real-time streaming AI responses.
+                    Engineered reusable <strong className="text-slate-900 dark:text-white">frontend components</strong> and backend APIs for model management, enabling real-time AI response streaming and seamless model interactions.
                   </li>
                 </ul>
               </div>
             </div>
 
-            {/* SECTION: PROJECT */}
+            {/* SECTION: PROJECTS */}
             <div className="space-y-4">
               <h2 className="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100 border-b-2 border-slate-300 dark:border-slate-700 pb-1 bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-sm">
-                PROJECT
+                PROJECTS
               </h2>
 
               {/* Project 1 */}
@@ -222,18 +225,18 @@ POSITION OF RESPONSIBILITY
                       GitHub
                     </a>
                   </div>
-                  <span className="text-xs font-mono font-semibold text-slate-500">Jul 2026 – Present</span>
+                  <span className="text-xs font-mono font-semibold text-slate-500">Sep 2026</span>
                 </div>
 
                 <ul className="list-disc list-outside pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                   <li>
-                    Developed an AI-powered digital wardrobe platform using <strong className="text-slate-900 dark:text-white">React, FastAPI, MongoDB, and Gemini API</strong> for intelligent wardrobe organization and outfit management.
+                    Built a full-stack digital wardrobe platform using <strong className="text-slate-900 dark:text-white">React.js, Node.js, Express.js, and MongoDB</strong>, leveraging <strong className="text-slate-900 dark:text-white">Gemini API</strong> for automated clothing analysis and personalized outfit recommendations.
                   </li>
                   <li>
-                    Built secure authentication, cloud-based image management, and LLM-powered clothing attribute extraction to automatically classify garments and generate detailed metadata.
+                    Integrated <strong className="text-slate-900 dark:text-white">LLM-powered attribute extraction</strong> to automatically identify garment categories, colors, patterns, materials, and other clothing metadata from uploaded images.
                   </li>
                   <li>
-                    Engineered scalable REST APIs supporting wardrobe management, AI-based outfit recommendations, favorites, and personalized search using a modular backend architecture.
+                    Implemented secure authentication using <strong className="text-slate-900 dark:text-white">Clerk</strong>, cloud-based image storage with <strong className="text-slate-900 dark:text-white">Cloudinary</strong>, and modular REST APIs for wardrobe management, personalized search, favorites, and outfit recommendations.
                   </li>
                 </ul>
               </div>
@@ -248,17 +251,18 @@ POSITION OF RESPONSIBILITY
                       GitHub
                     </a>
                   </div>
+                  <span className="text-xs font-mono font-semibold text-slate-500">June 2026</span>
                 </div>
 
                 <ul className="list-disc list-outside pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
                   <li>
-                    Designed and deployed an end-to-end AI-powered Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), engineering a scalable pipeline to process over <strong className="text-slate-900 dark:text-white">1.2 billion CAN bus messages</strong> through feature engineering, preprocessing, and sequence generation for multiclass attack detection.
+                    Engineered an end-to-end <strong className="text-slate-900 dark:text-white">Intrusion Detection System (IDS)</strong> for Vehicular Ad-hoc Networks (VANETs), developing a pipeline to process <strong className="text-slate-900 dark:text-white">1.2B+ CAN bus messages</strong> through feature engineering, preprocessing, and sequence generation for multiclass attack detection.
                   </li>
                   <li>
-                    Developed a custom <strong className="text-slate-900 dark:text-white">Transformer-BiLSTM-Attention</strong> architecture in PyTorch, leveraging cross dataset fine-tuning on multiple public CAN intrusion datasets to achieve up to <strong className="text-slate-900 dark:text-white">98% detection accuracy</strong> with improved generalization.
+                    Developed a custom <strong className="text-slate-900 dark:text-white">Transformer-BiLSTM-Attention</strong> architecture in PyTorch, leveraging cross-dataset fine-tuning on multiple public CAN intrusion datasets to achieve up to <strong className="text-slate-900 dark:text-white">98% detection accuracy</strong> with improved generalization.
                   </li>
                   <li>
-                    Built a production ready full-stack application using <strong className="text-slate-900 dark:text-white">React, FastAPI, and PostgreSQL</strong>, featuring live CAN bus monitoring, CSV-based traffic analysis, prediction history, confidence visualization, and an interactive SOC-style dashboard for real-time cybersecurity analytics.
+                    Built a production-ready full-stack application using <strong className="text-slate-900 dark:text-white">React, FastAPI, and PostgreSQL</strong>, featuring live CAN bus monitoring, CSV-based traffic analysis, prediction history, confidence visualization, and an interactive SOC-style dashboard for real-time cybersecurity analytics.
                   </li>
                 </ul>
               </div>
@@ -272,11 +276,11 @@ POSITION OF RESPONSIBILITY
 
               <ul className="list-disc list-outside pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                 <li><strong className="text-slate-900 dark:text-white">Programming Languages:</strong> C++, Python, JavaScript</li>
-                <li><strong className="text-slate-900 dark:text-white">Web Technologies:</strong> HTML, CSS, Node.js, Express.js, REST APIs, Vercel AI SDK</li>
-                <li><strong className="text-slate-900 dark:text-white">Databases:</strong> SQL, MongoDB, PostgreSQL</li>
-                <li><strong className="text-slate-900 dark:text-white">AI / ML:</strong> ML, Deep Learning, Prompt Engineering, OpenAI API (GenAI)</li>
-                <li><strong className="text-slate-900 dark:text-white">Tools & Platforms:</strong> Git, GitHub, Postman, Canva, VS Code</li>
-                <li><strong className="text-slate-900 dark:text-white">Core CS:</strong> Data Structures & Algorithms, DBMS, OOP, Operating Systems, Computer Networks</li>
+                <li><strong className="text-slate-900 dark:text-white">Web Technologies:</strong> React.js, HTML, CSS, Node.js, Express.js, REST APIs</li>
+                <li><strong className="text-slate-900 dark:text-white">AI &amp; Generative AI:</strong> Machine Learning, Deep Learning, LLMs, Prompt Engineering, OpenAI API, Vercel AI SDK</li>
+                <li><strong className="text-slate-900 dark:text-white">Databases:</strong> MySQL, MongoDB, PostgreSQL</li>
+                <li><strong className="text-slate-900 dark:text-white">Tools &amp; Platforms:</strong> Git, GitHub, Postman, AWS, Vercel</li>
+                <li><strong className="text-slate-900 dark:text-white">Core CS Subjects:</strong> DSA, OOPS, DBMS, Operating Systems, Computer Networks</li>
               </ul>
             </div>
 
@@ -288,10 +292,13 @@ POSITION OF RESPONSIBILITY
 
               <ul className="list-disc list-outside pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
                 <li>
-                  Solved <strong className="text-slate-900 dark:text-white">600+ Data Structures & Algorithms</strong> problems across <strong className="text-slate-900 dark:text-white">LeetCode</strong> and <strong className="text-slate-900 dark:text-white">Codeforces</strong>, demonstrating strong problem-solving and algorithmic skills.
+                  Ranked in the <strong className="text-slate-900 dark:text-white">Top 1%</strong> in <strong className="text-slate-900 dark:text-white">Data Analytics with Python</strong>.
                 </li>
                 <li>
-                  Secured <strong className="text-slate-900 dark:text-white">Runner-up position</strong> in the <strong className="text-slate-900 dark:text-white">NSUT BGMI Tournament</strong> sponsored by Monster Energy.
+                  Ranked in the <strong className="text-slate-900 dark:text-white">Top 1%</strong> in <strong className="text-slate-900 dark:text-white">Privacy and Security in Online Social Media</strong>.
+                </li>
+                <li>
+                  Solved <strong className="text-slate-900 dark:text-white">600+ Data Structures &amp; Algorithms</strong> problems across <strong className="text-slate-900 dark:text-white">LeetCode</strong> and <strong className="text-slate-900 dark:text-white">GeeksforGeeks</strong>.
                 </li>
               </ul>
             </div>
@@ -302,20 +309,30 @@ POSITION OF RESPONSIBILITY
                 POSITION OF RESPONSIBILITY
               </h2>
 
-              <div className="space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                <div className="flex justify-between items-center">
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-slate-600"></span>
-                    <strong className="text-slate-900 dark:text-white">Class Representative</strong>
+              <div className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                <div>
+                  <div className="flex justify-between items-center">
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600"></span>
+                      <strong className="text-slate-900 dark:text-white">Class Representative</strong>
+                    </div>
+                    <span className="font-medium text-slate-600 dark:text-slate-400">NSUT</span>
                   </div>
-                  <span className="font-medium text-slate-600 dark:text-slate-400">Netaji Subhas University of Technology</span>
+                  <p className="pl-3.5 text-xs text-slate-600 dark:text-slate-400 mt-0.5">
+                    Represented student concerns and coordinated academic communication between students and faculty.
+                  </p>
                 </div>
-                <div className="flex justify-between items-center">
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-slate-600"></span>
-                    <strong className="text-slate-900 dark:text-white">Discipline In-Charge</strong>
+                <div>
+                  <div className="flex justify-between items-center">
+                    <div className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600"></span>
+                      <strong className="text-slate-900 dark:text-white">Discipline In-Charge</strong>
+                    </div>
+                    <span className="font-medium text-slate-600 dark:text-slate-400">St. John’s Academy</span>
                   </div>
-                  <span className="font-medium text-slate-600 dark:text-slate-400">St. John’s Academy</span>
+                  <p className="pl-3.5 text-xs text-slate-600 dark:text-slate-400 mt-0.5">
+                    Maintained discipline and coordinated the smooth execution of school activities.
+                  </p>
                 </div>
               </div>
             </div>

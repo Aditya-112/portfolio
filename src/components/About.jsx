@@ -7,7 +7,7 @@ const About = () => {
       icon: <Code className="w-6 h-6 text-primary-600 dark:text-primary-400" />,
       value: "600+",
       label: "DSA Problems Solved",
-      subtext: "Across LeetCode & Codeforces",
+      subtext: "Across LeetCode & GeeksforGeeks",
       bg: "bg-primary-50/70 dark:bg-primary-950/40 border-primary-200/60 dark:border-primary-800/60"
     },
     {
@@ -31,7 +31,7 @@ const About = () => {
       degree: "B.Tech in Computer Science and Engineering",
       institution: "Netaji Subhas University of Technology (NSUT)",
       period: "2023 – 2027",
-      score: "CGPA: 7.60",
+      score: "CGPA: 7.70",
       location: "New Delhi, India",
       details: "Focusing on Software Engineering, Data Structures & Algorithms, AI/ML, Operating Systems, and Database Systems."
     },

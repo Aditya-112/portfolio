@@ -6,7 +6,7 @@ const Contact = () => {
   const [copiedPhone, setCopiedPhone] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('adityajareda4001@gmail.com');
+    navigator.clipboard.writeText('aditya.jareda.ug23@nsut.ac.in');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
   };
@@ -69,15 +69,15 @@ const Contact = () => {
                   Email Address
                 </div>
                 <a
-                  href="mailto:adityajareda4001@gmail.com"
+                  href="mailto:aditya.jareda.ug23@nsut.ac.in"
                   className="text-base font-bold text-slate-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors break-all"
                 >
-                  adityajareda4001@gmail.com
+                  aditya.jareda.ug23@nsut.ac.in
                 </a>
               </div>
 
               <a
-                href="mailto:adityajareda4001@gmail.com"
+                href="mailto:aditya.jareda.ug23@nsut.ac.in"
                 className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs text-white bg-primary-600 hover:bg-primary-700 transition-colors shadow-sm"
               >
                 <span>Send Email</span>

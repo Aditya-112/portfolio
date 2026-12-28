@@ -5,16 +5,16 @@ const Projects = () => {
   const projectsList = [
     {
       id: 'veloura',
-      title: 'Veloura: AI-Powered Digital Wardrobe Platform',
-      timeframe: 'Jul 2026 – Present',
+      title: 'Veloura – AI-Powered Digital Wardrobe Platform',
+      timeframe: 'Sep 2026',
       category: 'AI & Full-Stack Platform',
-      description: 'Wardrobe organization and outfit management platform powered by GenAI and automated clothing taxonomy classification.',
+      description: 'Full-stack digital wardrobe platform leveraging Gemini API for automated clothing analysis and personalized outfit recommendations.',
       features: [
-        'Secure authentication and cloud-based image management.',
-        'LLM-powered clothing attribute extraction that automatically classifies garments and generates detailed metadata.',
-        'Scalable REST APIs for wardrobe organization, AI-driven outfit recommendations, user favorites, and personalized semantic search.'
+        'Built a full-stack digital wardrobe platform using React.js, Node.js, Express.js, and MongoDB, leveraging Gemini API for automated clothing analysis and personalized outfit recommendations.',
+        'Integrated LLM-powered attribute extraction to automatically identify garment categories, colors, patterns, materials, and other clothing metadata from uploaded images.',
+        'Implemented secure authentication using Clerk, cloud-based image storage with Cloudinary, and modular REST APIs for wardrobe management, personalized search, favorites, and outfit recommendations.'
       ],
-      tech: ['React', 'FastAPI', 'MongoDB', 'Gemini API', 'Tailwind CSS'],
+      tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API', 'Clerk', 'Cloudinary'],
       demoUrl: 'https://veloura-flame-chi.vercel.app/login',
       githubUrl: 'https://github.com/Aditya-112/Veloura-',
       typeBadge: 'Featured AI Project',
@@ -30,14 +30,14 @@ const Projects = () => {
     },
     {
       id: 'securevanet',
-      title: 'SecureVANET-AI: Intrusion Detection System for Vehicular Networks',
-      timeframe: 'Research & Production Project',
+      title: 'SecureVANET-AI: AI-Powered Intrusion Detection System for Vehicular Networks',
+      timeframe: 'June 2026',
       category: 'Deep Learning & Cybersecurity',
-      description: 'End-to-end Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), processing multi-gigabyte CAN bus logs.',
+      description: 'End-to-end Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), processing 1.2B+ CAN bus messages.',
       features: [
-        'Scalable data engineering pipeline processing over 1.2 Billion CAN bus messages (feature engineering, preprocessing, sequence generation).',
-        'Custom Transformer-BiLSTM-Attention deep learning model in PyTorch, achieving up to 98% accuracy on multi-class cyber attack detection.',
-        'Production full-stack application featuring live CAN bus monitoring, CSV traffic analysis, prediction history, confidence visualization, and an interactive SOC dashboard.'
+        'Engineered an end-to-end Intrusion Detection System (IDS) for Vehicular Ad-hoc Networks (VANETs), developing a pipeline to process 1.2B+ CAN bus messages through feature engineering, preprocessing, and sequence generation for multiclass attack detection.',
+        'Developed a custom Transformer-BiLSTM-Attention architecture in PyTorch, leveraging cross-dataset fine-tuning on multiple public CAN intrusion datasets to achieve up to 98% detection accuracy with improved generalization.',
+        'Built a production-ready full-stack application using React, FastAPI, and PostgreSQL, featuring live CAN bus monitoring, CSV-based traffic analysis, prediction history, confidence visualization, and an interactive SOC-style dashboard for real-time cybersecurity analytics.'
       ],
       tech: ['PyTorch', 'React', 'FastAPI', 'PostgreSQL', 'BiLSTM-Attention'],
       githubUrl: 'https://github.com/Aditya-112/SecureVANET-AI',

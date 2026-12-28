@@ -11,10 +11,9 @@ const Experience = () => {
       location: "Remote / Hybrid",
       description: "Focused on AI Infrastructure, LLM Orchestration, and Real-Time Streaming Systems.",
       bullets: [
-        "Built an AI gateway providing a unified API layer across multiple LLM providers, abstracting provider-specific authentication, request/response formats, and API differences.",
-        "Designed a Transformer-based Model Router that selects suitable AI models dynamically based on request characteristics, latency constraints, and model capabilities.",
-        "Developed reusable frontend components and scalable backend APIs for model management, enabling live configuration updates and seamless developer workflows.",
-        "Implemented real-time streaming of AI responses (Server-Sent Events / WebSockets) for low-latency interactive user experiences."
+        "Developed a unified AI gateway integrating multiple LLM providers through a standardized API, abstracting provider-specific authentication, request/response formats, and integration logic.",
+        "Designed a Transformer-based model router to select suitable LLMs based on request characteristics and model capabilities.",
+        "Engineered reusable frontend components and backend APIs for model management, enabling real-time AI response streaming and seamless model interactions."
       ],
       techTags: ["LLM APIs", "Transformers", "REST APIs", "Streaming", "AI Gateway", "System Design"],
       highlightColor: "from-blue-500 to-primary-600"

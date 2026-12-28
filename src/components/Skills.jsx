@@ -12,31 +12,31 @@ const Skills = () => {
     {
       title: "Web Technologies",
       icon: <Globe className="w-5 h-5 text-sky-600 dark:text-sky-400" />,
-      skills: ["HTML", "CSS", "Node.js", "Express.js", "REST APIs", "Vercel AI SDK"],
+      skills: ["React.js", "HTML", "CSS", "Node.js", "Express.js", "REST APIs"],
       color: "border-sky-200/80 dark:border-sky-800/80"
+    },
+    {
+      title: "AI & Generative AI",
+      icon: <Cpu className="w-5 h-5 text-purple-600 dark:text-purple-400" />,
+      skills: ["Machine Learning", "Deep Learning", "LLMs", "Prompt Engineering", "OpenAI API", "Vercel AI SDK"],
+      color: "border-purple-200/80 dark:border-purple-800/80"
     },
     {
       title: "Databases",
       icon: <Database className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />,
-      skills: ["SQL", "MongoDB", "PostgreSQL"],
+      skills: ["MySQL", "MongoDB", "PostgreSQL"],
       color: "border-indigo-200/80 dark:border-indigo-800/80"
-    },
-    {
-      title: "AI / ML & GenAI",
-      icon: <Cpu className="w-5 h-5 text-purple-600 dark:text-purple-400" />,
-      skills: ["Machine Learning", "Deep Learning", "Prompt Engineering", "OpenAI API (GenAI)"],
-      color: "border-purple-200/80 dark:border-purple-800/80"
     },
     {
       title: "Tools & Platforms",
       icon: <Terminal className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
-      skills: ["Git", "GitHub", "Postman", "Canva", "VS Code"],
+      skills: ["Git", "GitHub", "Postman", "AWS", "Vercel"],
       color: "border-emerald-200/80 dark:border-emerald-800/80"
     },
     {
-      title: "Core CS Fundamentals",
+      title: "Core CS Subjects",
       icon: <BookOpen className="w-5 h-5 text-amber-600 dark:text-amber-400" />,
-      skills: ["Data Structures & Algorithms", "DBMS", "OOP", "Operating Systems", "Computer Networks"],
+      skills: ["DSA", "OOPS", "DBMS", "Operating Systems", "Computer Networks"],
       color: "border-amber-200/80 dark:border-amber-800/80"
     }
   ];
@@ -69,7 +69,7 @@ const Skills = () => {
                 DSA Achievement
               </div>
               <h4 className="text-xl sm:text-2xl font-bold">
-                Solved 600+ DSA problems across LeetCode and Codeforces
+                Solved 600+ DSA problems across LeetCode and GeeksforGeeks
               </h4>
             </div>
           </div>

@@ -44,7 +44,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="mailto:adityajareda4001@gmail.com"
+              href="mailto:aditya.jareda.ug23@nsut.ac.in"
               className="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-slate-100 dark:hover:bg-slate-900 transition-colors"
               aria-label="Email"
             >
